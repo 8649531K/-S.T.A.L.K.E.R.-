@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the Zone - S.T.A.L.K.E.R.</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="grain-overlay"></div>
+    <div class="scanlines"></div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="assets/radiation.svg" alt="Radiation Symbol" class="logo-icon">
+                <span class="logo-text">S.T.A.L.K.E.R.</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Zone</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="factions.html" class="nav-link">Factions</a></li>
+                <li><a href="artifacts.html" class="nav-link">Artifacts</a></li>
+                <li><a href="contact.html" class="nav-link active">Join</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Join the Zone</h1>
+            <p class="page-subtitle">Become a Stalker and venture into the unknown</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Registration Form -->
+                <div class="contact-form-wrapper">
+                    <h2>Stalker Registration</h2>
+                    <p class="form-warning">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        Warning: Entry into the Zone is extremely dangerous. Zone Command is not responsible for casualties.
+                    </p>
+                    <form class="contact-form" id="stalkerForm">
+                        <div class="form-group">
+                            <label for="stalkerName">Stalker Name</label>
+                            <input type="text" id="stalkerName" name="stalkerName" required>
+                            <span class="form-hint">Choose your Zone identity carefully</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="realName">Real Name</label>
+                            <input type="text" id="realName" name="realName" required>
+                            <span class="form-hint">For official records only</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Contact Frequency</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="form-hint">Emergency contact information</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="faction">Preferred Faction</label>
+                            <select id="faction" name="faction">
+                                <option value="">Independent Loner</option>
+                                <option value="duty">Duty</option>
+                                <option value="freedom">Freedom</option>
+                                <option value="scientists">Scientists</option>
+                                <option value="military">Military (Authorized Personnel Only)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="experience">Previous Experience</label>
+                            <select id="experience" name="experience">
+                                <option value="none">Green Stalker</option>
+                                <option value="basic">Some Zone Experience</option>
+                                <option value="veteran">Veteran Stalker</option>
+                                <option value="master">Master Stalker</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="equipment">Available Equipment</label>
+                            <textarea id="equipment" name="equipment" rows="4" placeholder="List your gear, weapons, and protective equipment..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="motivation">Motivation for Entering Zone</label>
+                            <textarea id="motivation" name="motivation" rows="4" placeholder="Why do you want to enter the Zone? Research, artifacts, answers..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="waiver" name="waiver" required>
+                                <span class="checkmark"></span>
+                                I understand the risks and waive all liability claims against Zone Command
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="protocols" name="protocols" required>
+                                <span class="checkmark"></span>
+                                I agree to follow all Zone safety protocols and emergency procedures
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Registration
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2>Zone Command</h2>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-radio"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Radio Frequency</h3>
+                                <p>145.820 MHz</p>
+                                <span class="contact-note">Emergency channel monitored 24/7</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-satellite"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Satellite Uplink</h3>
+                                <p>ZONE-COMM-001</p>
+                                <span class="contact-note">Encrypted communications only</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Checkpoint Coordinates</h3>
+                                <p>51.389°N, 30.099°E</p>
+                                <span class="contact-note">Primary entry checkpoint</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Zone Status -->
+                    <div class="zone-status">
+                        <h3>Current Zone Status</h3>
+                        <div class="status-items">
+                            <div class="status-item">
+                                <span class="status-indicator green"></span>
+                                <span>Entry Permissions: ACTIVE</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="status-indicator yellow"></span>
+                                <span>Anomaly Activity: MODERATE</span>
+                            </div>
+                            <div class="status-item">
+                                <span class="status-indicator red"></span>
+                                <span>Emission Warning: HIGH RISK</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Requirements -->
+                    <div class="requirements">
+                        <h3>Entry Requirements</h3>
+                        <ul class="requirements-list">
+                            <li><i class="fas fa-check"></i> Valid identification documents</li>
+                            <li><i class="fas fa-check"></i> Radiation detection equipment</li>
+                            <li><i class="fas fa-check"></i> Emergency medical kit</li>
+                            <li><i class="fas fa-check"></i> Communication device</li>
+                            <li><i class="fas fa-check"></i> Signed liability waiver</li>
+                            <li><i class="fas fa-check"></i> Proof of insurance (recommended)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Emergency Contacts -->
+                    <div class="emergency-contacts">
+                        <h3>Emergency Contacts</h3>
+                        <div class="emergency-item">
+                            <strong>Zone Medical:</strong> Radio Ch. 12
+                        </div>
+                        <div class="emergency-item">
+                            <strong>Anomaly Reporting:</strong> Radio Ch. 7
+                        </div>
+                        <div class="emergency-item">
+                            <strong>Evacuation Request:</strong> Radio Ch. 1
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>The Zone</h4>
+                    <p>Explore the mysteries of Chernobyl and uncover the secrets that lie within the exclusion zone.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About the Zone</a></li>
+                        <li><a href="factions.html">Factions</a></li>
+                        <li><a href="artifacts.html">Artifacts</a></li>
+                        <li><a href="contact.html">Join Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Warning</h4>
+                    <p class="warning-text">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        Unauthorized entry into the Zone is strictly prohibited.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 S.T.A.L.K.E.R. Zone Command. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

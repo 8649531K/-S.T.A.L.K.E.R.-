@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.T.A.L.K.E.R. - Welcome to the Zone</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="grain-overlay"></div>
+    <div class="scanlines"></div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="assets/radiation.svg" alt="Radiation Symbol" class="logo-icon">
+                <span class="logo-text">S.T.A.L.K.E.R.</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Zone</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="factions.html" class="nav-link">Factions</a></li>
+                <li><a href="artifacts.html" class="nav-link">Artifacts</a></li>
+                <li><a href="contact.html" class="nav-link">Join</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title glitch" data-text="WELCOME TO THE ZONE">WELCOME TO THE ZONE</h1>
+                <p class="hero-subtitle">Enter the forbidden territories of Chernobyl</p>
+                <p class="hero-description">
+                    The Zone awaits those brave enough to venture into its radioactive embrace. 
+                    Anomalies, artifacts, and mutants lurk in every shadow. Are you ready to become a Stalker?
+                </p>
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn btn-primary pulse">
+                        <i class="fas fa-radiation"></i>
+                        Enter the Zone
+                    </a>
+                    <a href="artifacts.html" class="btn btn-secondary">
+                        <i class="fas fa-gem"></i>
+                        View Artifacts
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="radiation-pulse">
+                    <img src="assets/gas-mask.svg" alt="Gas Mask" class="hero-icon">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Zone Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/anomaly.svg" alt="Anomaly">
+                    </div>
+                    <h3>Anomalous Activity</h3>
+                    <p>Mysterious phenomena that defy the laws of physics. Approach with extreme caution.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <img src="assets/detector.svg" alt="Detector">
+                    </div>
+                    <h3>Artifact Detection</h3>
+                    <p>Use advanced equipment to locate valuable artifacts hidden throughout the Zone.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Faction Warfare</h3>
+                    <p>Choose your allies carefully. The Zone is divided among competing factions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Status Section -->
+    <section class="status-panel">
+        <div class="container">
+            <div class="status-grid">
+                <div class="status-item">
+                    <div class="status-label">Radiation Level</div>
+                    <div class="status-bar">
+                        <div class="status-fill radiation-level" data-level="78"></div>
+                    </div>
+                    <div class="status-value">78 mSv/h</div>
+                </div>
+                <div class="status-item">
+                    <div class="status-label">Anomaly Activity</div>
+                    <div class="status-bar">
+                        <div class="status-fill anomaly-level" data-level="45"></div>
+                    </div>
+                    <div class="status-value">MODERATE</div>
+                </div>
+                <div class="status-item">
+                    <div class="status-label">Active Stalkers</div>
+                    <div class="status-value counter" data-target="1247">0</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>The Zone</h4>
+                    <p>Explore the mysteries of Chernobyl and uncover the secrets that lie within the exclusion zone.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About the Zone</a></li>
+                        <li><a href="factions.html">Factions</a></li>
+                        <li><a href="artifacts.html">Artifacts</a></li>
+                        <li><a href="contact.html">Join Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Warning</h4>
+                    <p class="warning-text">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        Unauthorized entry into the Zone is strictly prohibited.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 S.T.A.L.K.E.R. Zone Command. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

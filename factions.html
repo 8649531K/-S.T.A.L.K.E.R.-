@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factions - S.T.A.L.K.E.R.</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="grain-overlay"></div>
+    <div class="scanlines"></div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="assets/radiation.svg" alt="Radiation Symbol" class="logo-icon">
+                <span class="logo-text">S.T.A.L.K.E.R.</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Zone</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="factions.html" class="nav-link active">Factions</a></li>
+                <li><a href="artifacts.html" class="nav-link">Artifacts</a></li>
+                <li><a href="contact.html" class="nav-link">Join</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Zone Factions</h1>
+            <p class="page-subtitle">Choose your allegiance carefully</p>
+        </div>
+    </section>
+
+    <!-- Factions Section -->
+    <section class="factions-section">
+        <div class="container">
+            <div class="factions-grid">
+                <!-- Loners Faction -->
+                <div class="faction-card loners">
+                    <div class="faction-header">
+                        <div class="faction-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h2 class="faction-name">Loners</h2>
+                        <div class="faction-status neutral">Neutral</div>
+                    </div>
+                    <div class="faction-content">
+                        <p class="faction-description">
+                            Independent Stalkers who prefer to work alone or in small groups. 
+                            They trust no one but themselves and are driven by personal gain or curiosity.
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat">
+                                <span class="stat-label">Members:</span>
+                                <span class="stat-value">~400</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Territory:</span>
+                                <span class="stat-value">Cordon, Garbage</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Equipment:</span>
+                                <span class="stat-value">Basic</span>
+                            </div>
+                        </div>
+                        <div class="faction-traits">
+                            <span class="trait">Freedom-loving</span>
+                            <span class="trait">Self-reliant</span>
+                            <span class="trait">Opportunistic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Military Faction -->
+                <div class="faction-card military">
+                    <div class="faction-header">
+                        <div class="faction-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h2 class="faction-name">Military</h2>
+                        <div class="faction-status hostile">Hostile</div>
+                    </div>
+                    <div class="faction-content">
+                        <p class="faction-description">
+                            Government forces tasked with containing the Zone and preventing unauthorized access. 
+                            They shoot Stalkers on sight and maintain a strict military hierarchy.
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat">
+                                <span class="stat-label">Members:</span>
+                                <span class="stat-value">~250</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Territory:</span>
+                                <span class="stat-value">Perimeter, Checkpoints</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Equipment:</span>
+                                <span class="stat-value">Military Grade</span>
+                            </div>
+                        </div>
+                        <div class="faction-traits">
+                            <span class="trait">Disciplined</span>
+                            <span class="trait">Well-equipped</span>
+                            <span class="trait">Authoritarian</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Duty Faction -->
+                <div class="faction-card duty">
+                    <div class="faction-header">
+                        <div class="faction-icon">
+                            <i class="fas fa-flag"></i>
+                        </div>
+                        <h2 class="faction-name">Duty</h2>
+                        <div class="faction-status friendly">Friendly</div>
+                    </div>
+                    <div class="faction-content">
+                        <p class="faction-description">
+                            A paramilitary organization dedicated to containing and studying the Zone. 
+                            They believe the Zone is a threat to humanity that must be controlled.
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat">
+                                <span class="stat-label">Members:</span>
+                                <span class="stat-value">~180</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Territory:</span>
+                                <span class="stat-value">Rostok, Bar</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Equipment:</span>
+                                <span class="stat-value">Military</span>
+                            </div>
+                        </div>
+                        <div class="faction-traits">
+                            <span class="trait">Protective</span>
+                            <span class="trait">Organized</span>
+                            <span class="trait">Dutiful</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Freedom Faction -->
+                <div class="faction-card freedom">
+                    <div class="faction-header">
+                        <div class="faction-icon">
+                            <i class="fas fa-dove"></i>
+                        </div>
+                        <h2 class="faction-name">Freedom</h2>
+                        <div class="faction-status friendly">Friendly</div>
+                    </div>
+                    <div class="faction-content">
+                        <p class="faction-description">
+                            Anarchist faction that believes the Zone should be free and open to everyone. 
+                            They oppose both the Military and Duty in their efforts to control the Zone.
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat">
+                                <span class="stat-label">Members:</span>
+                                <span class="stat-value">~150</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Territory:</span>
+                                <span class="stat-value">Army Warehouses</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Equipment:</span>
+                                <span class="stat-value">Varied</span>
+                            </div>
+                        </div>
+                        <div class="faction-traits">
+                            <span class="trait">Free-spirited</span>
+                            <span class="trait">Rebellious</span>
+                            <span class="trait">Anti-authority</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scientists Faction -->
+                <div class="faction-card scientists">
+                    <div class="faction-header">
+                        <div class="faction-icon">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <h2 class="faction-name">Scientists</h2>
+                        <div class="faction-status neutral">Neutral</div>
+                    </div>
+                    <div class="faction-content">
+                        <p class="faction-description">
+                            Researchers and academics who study the Zone's anomalies and artifacts. 
+                            They seek to understand the Zone's mysteries through scientific method.
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat">
+                                <span class="stat-label">Members:</span>
+                                <span class="stat-value">~80</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Territory:</span>
+                                <span class="stat-value">Yantar, Labs</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Equipment:</span>
+                                <span class="stat-value">Research</span>
+                            </div>
+                        </div>
+                        <div class="faction-traits">
+                            <span class="trait">Analytical</span>
+                            <span class="trait">Knowledge-seeking</span>
+                            <span class="trait">Cautious</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bandits Faction -->
+                <div class="faction-card bandits">
+                    <div class="faction-header">
+                        <div class="faction-icon">
+                            <i class="fas fa-skull"></i>
+                        </div>
+                        <h2 class="faction-name">Bandits</h2>
+                        <div class="faction-status hostile">Hostile</div>
+                    </div>
+                    <div class="faction-content">
+                        <p class="faction-description">
+                            Criminals and outcasts who prey on other Stalkers. They rob, murder, and extort 
+                            anyone weaker than themselves, making the Zone even more dangerous.
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat">
+                                <span class="stat-label">Members:</span>
+                                <span class="stat-value">~200</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Territory:</span>
+                                <span class="stat-value">Dark Valley, Hideouts</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Equipment:</span>
+                                <span class="stat-value">Stolen</span>
+                            </div>
+                        </div>
+                        <div class="faction-traits">
+                            <span class="trait">Ruthless</span>
+                            <span class="trait">Opportunistic</span>
+                            <span class="trait">Untrustworthy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Faction Relations -->
+            <div class="faction-relations">
+                <h2>Faction Relations</h2>
+                <div class="relations-matrix">
+                    <div class="relation-item">
+                        <span class="relation-factions">Duty vs Freedom</span>
+                        <span class="relation-status hostile">Hostile</span>
+                    </div>
+                    <div class="relation-item">
+                        <span class="relation-factions">Military vs All Stalkers</span>
+                        <span class="relation-status hostile">Hostile</span>
+                    </div>
+                    <div class="relation-item">
+                        <span class="relation-factions">Scientists vs Loners</span>
+                        <span class="relation-status neutral">Neutral</span>
+                    </div>
+                    <div class="relation-item">
+                        <span class="relation-factions">Bandits vs Everyone</span>
+                        <span class="relation-status hostile">Hostile</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>The Zone</h4>
+                    <p>Explore the mysteries of Chernobyl and uncover the secrets that lie within the exclusion zone.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About the Zone</a></li>
+                        <li><a href="factions.html">Factions</a></li>
+                        <li><a href="artifacts.html">Artifacts</a></li>
+                        <li><a href="contact.html">Join Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Warning</h4>
+                    <p class="warning-text">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        Unauthorized entry into the Zone is strictly prohibited.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 S.T.A.L.K.E.R. Zone Command. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

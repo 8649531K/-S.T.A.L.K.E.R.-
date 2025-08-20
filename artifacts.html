@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artifacts - S.T.A.L.K.E.R.</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="grain-overlay"></div>
+    <div class="scanlines"></div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="assets/radiation.svg" alt="Radiation Symbol" class="logo-icon">
+                <span class="logo-text">S.T.A.L.K.E.R.</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Zone</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="factions.html" class="nav-link">Factions</a></li>
+                <li><a href="artifacts.html" class="nav-link active">Artifacts</a></li>
+                <li><a href="contact.html" class="nav-link">Join</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Zone Artifacts</h1>
+            <p class="page-subtitle">Mysterious objects born from anomalous activity</p>
+        </div>
+    </section>
+
+    <!-- Artifacts Section -->
+    <section class="artifacts-section">
+        <div class="container">
+            <!-- Artifact Categories -->
+            <div class="artifact-filters">
+                <button class="filter-btn active" data-category="all">All Artifacts</button>
+                <button class="filter-btn" data-category="protective">Protective</button>
+                <button class="filter-btn" data-category="enhancement">Enhancement</button>
+                <button class="filter-btn" data-category="rare">Rare</button>
+                <button class="filter-btn" data-category="dangerous">Dangerous</button>
+            </div>
+
+            <!-- Artifacts Grid -->
+            <div class="artifacts-grid">
+                <!-- Soul Artifact -->
+                <div class="artifact-card" data-category="protective rare">
+                    <div class="artifact-image">
+                        <div class="artifact-glow soul-glow">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                    </div>
+                    <div class="artifact-info">
+                        <h3 class="artifact-name">Soul</h3>
+                        <div class="artifact-rarity rare">Rare</div>
+                        <p class="artifact-description">
+                            A crystalline formation that provides exceptional protection against psychic anomalies 
+                            and reduces the effects of psi-emissions.
+                        </p>
+                        <div class="artifact-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">Radiation:</span>
+                                <span class="stat-value positive">-20</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Psi-Protection:</span>
+                                <span class="stat-value positive">+15</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Value:</span>
+                                <span class="stat-value">45,000₽</span>
+                            </div>
+                        </div>
+                        <div class="artifact-effects">
+                            <span class="effect positive">Psychic Shield</span>
+                            <span class="effect positive">Rad Cleansing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Flash Artifact -->
+                <div class="artifact-card" data-category="enhancement">
+                    <div class="artifact-image">
+                        <div class="artifact-glow flash-glow">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                    </div>
+                    <div class="artifact-info">
+                        <h3 class="artifact-name">Flash</h3>
+                        <div class="artifact-rarity common">Common</div>
+                        <p class="artifact-description">
+                            An electrostatic artifact that increases the body's electrical conductivity, 
+                            providing protection against electrical anomalies.
+                        </p>
+                        <div class="artifact-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">Shock Resistance:</span>
+                                <span class="stat-value positive">+30</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Radiation:</span>
+                                <span class="stat-value negative">+10</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Value:</span>
+                                <span class="stat-value">8,000₽</span>
+                            </div>
+                        </div>
+                        <div class="artifact-effects">
+                            <span class="effect positive">Electrical Shield</span>
+                            <span class="effect negative">Mild Radiation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Moonlight Artifact -->
+                <div class="artifact-card" data-category="protective rare">
+                    <div class="artifact-image">
+                        <div class="artifact-glow moonlight-glow">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                    </div>
+                    <div class="artifact-info">
+                        <h3 class="artifact-name">Moonlight</h3>
+                        <div class="artifact-rarity rare">Rare</div>
+                        <p class="artifact-description">
+                            A translucent, moon-like artifact that provides excellent protection against 
+                            radiation while enhancing night vision capabilities.
+                        </p>
+                        <div class="artifact-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">Radiation:</span>
+                                <span class="stat-value positive">-30</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Night Vision:</span>
+                                <span class="stat-value positive">+25</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Value:</span>
+                                <span class="stat-value">35,000₽</span>
+                            </div>
+                        </div>
+                        <div class="artifact-effects">
+                            <span class="effect positive">Rad Protection</span>
+                            <span class="effect positive">Enhanced Vision</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Meat Chunk Artifact -->
+                <div class="artifact-card" data-category="enhancement dangerous">
+                    <div class="artifact-image">
+                        <div class="artifact-glow meat-glow">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                    <div class="artifact-info">
+                        <h3 class="artifact-name">Meat Chunk</h3>
+                        <div class="artifact-rarity uncommon">Uncommon</div>
+                        <p class="artifact-description">
+                            A grotesque biological artifact that accelerates healing and regeneration 
+                            at the cost of increased radiation exposure.
+                        </p>
+                        <div class="artifact-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">Health Regen:</span>
+                                <span class="stat-value positive">+40</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Radiation:</span>
+                                <span class="stat-value negative">+25</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Value:</span>
+                                <span class="stat-value">15,000₽</span>
+                            </div>
+                        </div>
+                        <div class="artifact-effects">
+                            <span class="effect positive">Rapid Healing</span>
+                            <span class="effect negative">High Radiation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Goldfish Artifact -->
+                <div class="artifact-card" data-category="enhancement rare">
+                    <div class="artifact-image">
+                        <div class="artifact-glow goldfish-glow">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                    </div>
+                    <div class="artifact-info">
+                        <h3 class="artifact-name">Goldfish</h3>
+                        <div class="artifact-rarity rare">Rare</div>
+                        <p class="artifact-description">
+                            A golden, fish-shaped artifact that enhances the wearer's endurance 
+                            and resistance to chemical anomalies.
+                        </p>
+                        <div class="artifact-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">Endurance:</span>
+                                <span class="stat-value positive">+35</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Chemical Resist:</span>
+                                <span class="stat-value positive">+20</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Value:</span>
+                                <span class="stat-value">42,000₽</span>
+                            </div>
+                        </div>
+                        <div class="artifact-effects">
+                            <span class="effect positive">Stamina Boost</span>
+                            <span class="effect positive">Chemical Shield</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fireball Artifact -->
+                <div class="artifact-card" data-category="dangerous">
+                    <div class="artifact-image">
+                        <div class="artifact-glow fireball-glow">
+                            <i class="fas fa-fire-flame-curved"></i>
+                        </div>
+                    </div>
+                    <div class="artifact-info">
+                        <h3 class="artifact-name">Fireball</h3>
+                        <div class="artifact-rarity uncommon">Uncommon</div>
+                        <p class="artifact-description">
+                            A burning sphere that provides thermal protection but constantly 
+                            emits dangerous levels of radiation and heat.
+                        </p>
+                        <div class="artifact-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">Burn Protection:</span>
+                                <span class="stat-value positive">+40</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Radiation:</span>
+                                <span class="stat-value negative">+30</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Value:</span>
+                                <span class="stat-value">18,000₽</span>
+                            </div>
+                        </div>
+                        <div class="artifact-effects">
+                            <span class="effect positive">Fire Shield</span>
+                            <span class="effect negative">Radiation Source</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Artifact Information -->
+            <div class="artifact-info-section">
+                <h2>Artifact Research</h2>
+                <div class="research-grid">
+                    <div class="research-card">
+                        <h3>Formation Process</h3>
+                        <p>
+                            Artifacts are formed when matter is exposed to anomalous fields for extended periods. 
+                            The exact process remains unknown, but it appears to involve quantum-level alterations 
+                            to atomic structures.
+                        </p>
+                    </div>
+                    <div class="research-card">
+                        <h3>Detection Methods</h3>
+                        <p>
+                            Most artifacts emit unique electromagnetic signatures that can be detected using 
+                            specialized equipment. The Echo detector is most commonly used by Stalkers for 
+                            artifact hunting.
+                        </p>
+                    </div>
+                    <div class="research-card">
+                        <h3>Safety Protocols</h3>
+                        <p>
+                            All artifacts should be stored in lead-lined containers when not in use. 
+                            Prolonged exposure to certain artifacts can cause cellular damage, mutation, 
+                            or psychological effects.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>The Zone</h4>
+                    <p>Explore the mysteries of Chernobyl and uncover the secrets that lie within the exclusion zone.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About the Zone</a></li>
+                        <li><a href="factions.html">Factions</a></li>
+                        <li><a href="artifacts.html">Artifacts</a></li>
+                        <li><a href="contact.html">Join Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Warning</h4>
+                    <p class="warning-text">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        Unauthorized entry into the Zone is strictly prohibited.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 S.T.A.L.K.E.R. Zone Command. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
